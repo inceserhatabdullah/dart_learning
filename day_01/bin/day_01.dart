@@ -1,4 +1,10 @@
+// Bir değişkeni tanımlarken hemen değer vermek istemiyorsan ama kullanılmadan önce değer alacağını biliyorsan late kullanabilirsin.
+late String value;
+
 void main() {
+  value = 'value';
+  print(value);
+
   // variableExamples();
   // collectionExamples();
   // conversionExamples();
